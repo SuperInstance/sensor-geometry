@@ -88,3 +88,10 @@ impl core::fmt::Display for Error {
 
 /// Convenience result type.
 pub type Result<T> = core::result::Result<T, Error>;
+
+impl A2Quantizer {
+    /// Lego stud: alias of `max_error` under the shared stud name.
+    pub fn max_constraint_error(&self) -> f64 {
+        self.max_error()
+    }
+}
