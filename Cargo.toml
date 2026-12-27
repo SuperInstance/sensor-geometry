@@ -1,0 +1,17 @@
+[package]
+name = "sensor-geometry"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+license = "MIT"
+description = "Exact rational orientation, snap sampling, deadband filtering and lattice quantization for sensor drivers"
+homepage = "https://github.com/SuperInstance/sensor-geometry"
+repository = "https://github.com/SuperInstance/sensor-geometry"
+readme = "README.md"
+keywords = ["sensor", "geometry", "quantization", "no-std", "exact-arithmetic"]
+categories = ["science", "mathematics", "no-std", "embedded"]
+
+[dependencies]
+
+[profile.release]
+overflow-checks = true
